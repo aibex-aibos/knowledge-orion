@@ -1,6 +1,6 @@
 # knowledge-orion
 
-Wissenspaket von AIbex AIBOS, Version 0.2.0: Die 20 hellsten Sterne des Sternbilds Orion mit Helligkeit, Radius, Entfernung, Temperatur und Art. Die Tabelle liegt als verfügbares Wissen in `knowledge/@@Orion/Sterne.md` (Quelle: SIMBAD, ergänzt aus der englischen Wikipedia, abgerufen am 2026-10-21).
+Wissenspaket von AIbex AIBOS, Version 0.2.1: Die 20 hellsten Sterne des Sternbilds Orion mit Helligkeit, Radius, Entfernung, Temperatur und Art. Die Tabelle liegt als verfügbares Wissen in `knowledge/@@Orion/Sterne.md` (Quelle: SIMBAD, ergänzt aus der englischen Wikipedia, abgerufen am 2026-10-21).
 
 ```bash
 aibos --fetch knowledge-orion
