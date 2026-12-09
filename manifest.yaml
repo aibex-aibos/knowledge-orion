@@ -1,5 +1,5 @@
 name: knowledge-orion
-version: 0.2.1-rc1
+version: 0.2.1
 type: knowledge
 description: Die 20 hellsten Sterne des Sternbilds Orion mit Helligkeit, Radius, Entfernung, Temperatur und Art
 requires:
